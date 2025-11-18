@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block title %}Welcome - SmartTasker{% endblock %}
+
+{% block content %}
+  <div class="text-center mt-5">
+    {% if username %}
+      <h1 class="display-5 fw-bold">Welcome back, <span class="text-primary">{{ username }}!</span> 👋</h1>
+      <p class="lead mt-3">Ready to manage your tasks and boost your productivity?</p>
+    {% else %}
+      <h1 class="display-5 fw-bold">Welcome to <span class="text-primary">SmartTasker</span></h1>
+      <p class="lead mt-3">Login or register to get started.</p>
+    {% endif %}
+  </div>
+{% endblock %}
